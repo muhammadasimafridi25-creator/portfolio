@@ -1,0 +1,6 @@
+# Secrets & deployment config (never commit)
+deploy.md
+rules.md
+.env
+*.key
+*.pem
